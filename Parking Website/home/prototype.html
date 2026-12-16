@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#000000" />
+  <title>Prototype — Parkway</title>
+  <link rel="stylesheet" href="styles.css?v=product-reliability-1" />
+</head>
+<body class="prototype-page">
+  <header class="topbar">
+    <a class="brand" href="index.html" aria-label="Parkway home">
+      <span class="brand-mark"><img src="parkway-logo.png" alt="" /></span>
+      <span>Parkway</span>
+    </a>
+    <nav aria-label="Main navigation">
+      <a class="nav-link" href="research.html">Research</a>
+      <a class="nav-link" href="use-cases.html">Use Cases</a>
+      <a class="nav-link active" href="prototype.html" aria-current="page">Prototype</a>
+      <a class="nav-link" href="product-reliability.html">Product Reliability</a>
+      <a class="nav-link" href="about.html">About the team</a>
+    </nav>
+    <a class="account-button" href="index.html">Find a spot</a>
+  </header>
+
+  <main>
+    <section class="about-hero prototype-hero">
+      <div>
+        <p class="eyebrow">Parkway</p>
+        <h1>Prototype</h1>
+      </div>
+      <p>Project overview and screenshots.</p>
+    </section>
+
+    <section class="prototype-content" aria-labelledby="prototypeDescriptionTitle">
+      <div class="prototype-heading">
+        <div>
+          <p class="eyebrow">Project preview</p>
+          <h2 id="prototypeDescriptionTitle">About the prototype</h2>
+        </div>
+      </div>
+
+      <div class="prototype-description-copy">
+        Parkway is an app used to help find parking spaces. It includes a sign-in screen with an option to continue without an account. The sign-in screen can be reopened at any time to create an account or sign in to an existing one. At the top of the screen, there are options to either enter a location or use your own location. Once a location is entered or you use your own, the menu opens. The menu displays distances to certain parking spaces as well as the name of the lot or parking space. Green markers will appear on the map to signify parking spots. Real parking data is uploaded to the app via the Overpass API. The app might lag or be slow while this data is being uploaded.
+      </div>
+
+      <div class="prototype-gallery" aria-label="Prototype screenshots">
+        <figure class="prototype-card">
+          <figcaption><strong>Screenshot 1</strong></figcaption>
+          <img class="prototype-preview" src="prototype-assets/prototype-screenshot-1.png" alt="Parkway mobile app sign-in screen" />
+        </figure>
+        <figure class="prototype-card">
+          <figcaption><strong>Screenshot 2</strong></figcaption>
+          <img class="prototype-preview" src="prototype-assets/prototype-screenshot-2.png" alt="Parkway parking map with nearby spot details" />
+        </figure>
+        <figure class="prototype-card">
+          <figcaption><strong>Screenshot 3</strong></figcaption>
+          <img class="prototype-preview" src="prototype-assets/prototype-screenshot-3.png" alt="Parkway map showing nearby parking locations" />
+        </figure>
+      </div>
+
+      <div class="prototype-link-section">
+        <p class="eyebrow">Try it yourself</p>
+        <a class="cases-cta-link" href="https://mellow-mandazi-8b5c36.netlify.app" target="_blank" rel="noopener noreferrer">Open Parkway prototype <span aria-hidden="true">→</span></a>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

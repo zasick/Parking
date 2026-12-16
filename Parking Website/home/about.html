@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#000000" />
+  <title>About Us — Parkway</title>
+  <link rel="stylesheet" href="styles.css?v=team-photos-2" />
+</head>
+<body class="about-page">
+  <header class="topbar">
+    <a class="brand" href="index.html" aria-label="Parkway home">
+      <span class="brand-mark"><img src="parkway-logo.png" alt="" /></span>
+      <span>Parkway</span>
+    </a>
+    <nav aria-label="Main navigation">
+      <a class="nav-link" href="research.html">Research</a>
+      <a class="nav-link" href="use-cases.html">Use Cases</a>
+      <a class="nav-link" href="prototype.html">Prototype</a>
+      <a class="nav-link" href="product-reliability.html">Product Reliability</a>
+      <a class="nav-link active" href="about.html" aria-current="page">About the team</a>
+    </nav>
+    <a class="account-button" href="index.html">Back to Parkway</a>
+  </header>
+
+  <main>
+    <section class="about-hero">
+      <div>
+        <p class="eyebrow">The people behind Parkway</p>
+        <h1>Built by a team<br><span>moving cities forward.</span></h1>
+      </div>
+      <p>Meet the students bringing their experience in technology, research, and prototyping to Parkway.</p>
+    </section>
+
+    <section class="team-section">
+      <div class="team-heading">
+        <div>
+          <p class="eyebrow">Meet the team</p>
+          <h2>People of Parkway</h2>
+        </div>
+      </div>
+
+      <p class="team-photo-status" id="teamPhotoStatus" role="status" aria-live="polite">Team photos are saved in this browser.</p>
+      <div class="profile-grid" id="profileGrid" aria-live="polite"></div>
+    </section>
+
+  </main>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="about.js?v=team-photos-2"></script>
+</body>
+</html>
